@@ -2,6 +2,10 @@
 
 LungSight is a research app for reviewing regions flagged by a YOLOv8 model on chest X-rays. The React viewer displays the uploaded image alongside the model’s findings and confidence scores.
 
+## Demo
+
+<video src="frontend/src/video/lungsight.mov" controls muted></video>
+
 ## Setup
 
 Use Node.js 20.19+ in the 20.x line or Node.js 22.12+. Use a Python version supported by PyTorch. The workspace was verified with Python 3.14.
