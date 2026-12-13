@@ -1,4 +1,4 @@
-# LungSight - Pulmonary Nodule Detection
+# lungsight - Pulmonary Nodule Detection
 
 LungSight is a research app for reviewing regions flagged by a YOLOv8 model on chest X-rays. The React viewer displays the uploaded image alongside the model’s findings and confidence scores.
 
