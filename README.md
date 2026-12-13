@@ -4,7 +4,7 @@ LungSight is a research app for reviewing regions flagged by a YOLOv8 model on c
 
 ## Demo
 
-<video src="frontend/src/video/lungsight.mov" controls muted></video>
+[Watch the LungSight Demo](frontend/src/video/lungsight.mov)
 
 ## Setup
 
@@ -18,8 +18,6 @@ npm --prefix frontend ci
 npm --prefix frontend run build
 python backend/app.py
 ```
-
-FastAPI serves the React app and prediction API on port 8000. [Open LungSight](http://localhost:8000)
 
 ## Review a scan
 
