@@ -4,7 +4,7 @@ LungSight is a research app for reviewing regions flagged by a YOLOv8 model on c
 
 ## Demo
 
-![LungSight Demo](frontend/public/lungsight.gif)
+![LungSight Demo](frontend/src/video/lungsight.gif)
 [Download Demo](frontend/src/video/lungsight.mov)
 
 ## Setup
